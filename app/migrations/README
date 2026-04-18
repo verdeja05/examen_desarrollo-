@@ -1,0 +1,9 @@
+# Migraciones gestionadas por Flask-Migrate
+#
+# Comandos para inicializar:
+#
+#   flask db init          → crea la carpeta migrations/
+#   flask db migrate -m "initial tables"
+#   flask db upgrade
+#
+# Este archivo es solo referencia. La carpeta real se genera con `flask db init`.

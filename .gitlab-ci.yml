@@ -1,0 +1,24 @@
+stages:
+  - build
+  - deploy
+
+build_job:
+  stage: build
+  image: python:3.11-slim
+  script:
+    - pip install -r requirements.txt
+    - echo "Build OK"
+
+deploy_dev:
+  stage: deploy
+  script:
+    - echo "Desplegando en DEV (EC2)..."
+  only:
+    - develop
+
+deploy_prod:
+  stage: deploy
+  script:
+    - echo "Desplegando en PROD (EC2)..."
+  only:
+    - main
